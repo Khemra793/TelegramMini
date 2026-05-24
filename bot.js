@@ -14,8 +14,7 @@ const TelegramBot = require('node-telegram-bot-api');
 
 // Configuration
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN || '8995433984:AAHE6gj2ekubdRNdXTl8VHZCddp7fw2q8Yc';
-const MINI_APP_URL = process.env.MINI_APP_URL || 'https://6a12a393d4281ae356aa1888--coruscating-liger-bd8517.netlify.app/';
-
+const MINI_APP_URL = process.env.MINI_APP_URL || 'https://telegram-mini-azure.vercel.app/';
 function buildOpenAppKeyboard() {
   return {
     inline_keyboard: [
