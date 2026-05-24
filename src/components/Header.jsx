@@ -11,7 +11,7 @@ export default function Header() {
           </svg>
         </div>
         <div>
-          <div className="text-sm font-semibold">We Spa Investment</div>
+          <div className="text-sm font-semibold">We Spa Investment Co.,Ltd</div>
           <div className="text-xs text-slate-500">សេវាប្រាក់កម្ភ / Pawn & Loan</div>
         </div>
       </div>
